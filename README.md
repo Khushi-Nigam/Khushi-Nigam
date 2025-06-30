@@ -43,8 +43,8 @@ You can click the Preview link to take a look at your changes.
 
 ## 🌐 Connect with Me
 
-- [LinkedIn][(https://www.linkedin.com/in/khushinigam7/)](https://www.linkedin.com/in/khushinigam7/)
-- [Twitter][(https://twitter.com/khushi_nigam)](https://x.com/Khushi_Nigam007)
+- [LinkedIn][Follow me](https://www.linkedin.com/in/khushinigam7/)
+- [Twitter][(Follow Me)](https://x.com/Khushi_Nigam007)
 
 ## 🏆 Achievements
 
