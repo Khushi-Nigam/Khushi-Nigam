@@ -229,29 +229,6 @@ User Stories · BRD · FRD · SRS
 > Learning never stops.
 
 ---
-
-## 📈 My GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Khushi-Nigam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi-Nigam&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Khushi-Nigam&theme=tokyonight&hide_border=true" width="70%" />
-
-</div>
-
-### 🟦 Contribution Journey
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/4096ff/Khushi-Nigam" width="95%" alt="GitHub contribution graph" />
-
-</div>
-
 ---
 
 ## 🤝 Let's Connect
