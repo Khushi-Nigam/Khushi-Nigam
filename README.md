@@ -1,7 +1,5 @@
 # Hi, I'm Khushi Nigam 👋
 
-### Business Analyst 
-
 I bridge the gap between business needs and technology by translating requirements into structured documentation, clear workflows, and practical product solutions.
 
 Currently working as a **Business Analyst**, with 1.3+ years of experience contributing to Healthcare Information Management Systems (HIMS) and ERP products.
