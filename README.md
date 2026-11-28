@@ -5,7 +5,7 @@ Welcome to my GitHub profile! I'm Khushi, a passionate data science enthusiast w
 ## 🚀 About Me
 - 👋 Hi, I’m Khushi-Nigam
 - 👀 I have experience working as a contributor for GSSOC Extd'24 
-- 🌱 I am a Data Analyst Enthusiast.
+- 🌱 I am an Analyst.
 - 💞️ I am currently working with several Python libraries and data visualization tools.
 - 📫 How to reach me nigamkhushi125@gmail.com
 - 😄 Pronouns: She/Her
