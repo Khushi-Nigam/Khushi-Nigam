@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=190&section=header&text=Khushi%20Nigam&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Business%20%C3%97%20Product%20%C3%97%20Data%20%C3%97%20Technology&descAlignY=60&descSize=17" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Business+Analyst;Product+Thinker;Data+Analytics+Enthusiast;Technology+Explorer;Problem+Solver+%26+Builder" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Business+Analyst+by+Profession;Product+Thinker+by+Mindset;Analytical+by+Approach;Creative+by+Nature;Problem+Solver+by+Passion" />
 
 </div>
 
