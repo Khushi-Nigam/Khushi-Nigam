@@ -1,6 +1,6 @@
 # Hi, I'm Khushi Nigam 👋
 
-### Business Analyst | Healthcare IT | ERP | Data Analysis
+### Business Analyst 
 
 I bridge the gap between business needs and technology by translating requirements into structured documentation, clear workflows, and practical product solutions.
 
