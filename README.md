@@ -39,8 +39,6 @@ From business analysis and product workflows to programming, data analytics and 
 
 <br/>
 
-**I don't believe in being limited to one skill or one perspective.**
-
 </div>
 
 ---
@@ -238,13 +236,13 @@ User Stories · BRD · FRD · SRS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Khushi-Nigam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi-Nigam&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://streak-stats.demolab.com?user=Khushi-Nigam&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
@@ -252,7 +250,7 @@ User Stories · BRD · FRD · SRS
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/4096ff/YOUR_GITHUB_USERNAME" width="95%" alt="GitHub contribution graph" />
+<img src="https://ghchart.rshah.org/4096ff/Khushi-Nigam" width="95%" alt="GitHub contribution graph" />
 
 </div>
 
