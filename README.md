@@ -14,7 +14,7 @@
 
 ## 👋 A Little Introduction
 
-I'm a **Business Analyst with 1.3+ years of experience** in software product development, working at the intersection of business requirements, technology and product thinking.
+I'm a **Business Analyst with 1.5 years of experience** in software product development, working at the intersection of business requirements, technology and product thinking.
 
 I enjoy exploring different areas of technology, understanding complex problems, analysing data and turning ideas into meaningful solutions.
 
